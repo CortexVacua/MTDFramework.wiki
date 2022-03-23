@@ -16,9 +16,9 @@ deactivate
 systemctl daemon-reload
 systemctl enable MTDFramework
 ```
-
-With this done the framework should be up and running in the background. This even persists after a reboot/restart.
 7. Restart system or start service manually by running:
 ```
 systemctl start MTDFramework
 ```
+
+With this done the framework should be up and running in the background. This even persists after a reboot/restart.
